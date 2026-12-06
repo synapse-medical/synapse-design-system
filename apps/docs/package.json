@@ -19,12 +19,12 @@
     "@synapse-medical/design": "workspace:*",
     "astro": "^7.4.4",
     "bootstrap-icons": "1.11.3",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "starlight-llms-txt": "^0.12.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "typescript": "^6.0.0",
-    "wrangler": "4.155.0"
+    "wrangler": "4.170.0"
   }
 }
